@@ -5,7 +5,7 @@
 
 
 def print_hi(name):
-    # Use a b12reakpoint in the code line below to debug your script.
+    # Use a b123reakpoint in the code line below to debug your script.
     print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
 
 
